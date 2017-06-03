@@ -1,0 +1,1 @@
+Målgrupp, pesonas, scenarios, stilguide, målgrupp, designprinciper 
