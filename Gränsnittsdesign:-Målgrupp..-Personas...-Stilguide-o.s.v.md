@@ -11,6 +11,6 @@ Jag har valt denna målgrupp eftersom kvinnor/män mellan 18-25 inte handlar fru
 
 ## stilguide  
 
-## målgrupp 
-
 ## designprinciper 
+
+## Dokumentation och Skisser finns i misc mappen
