@@ -1,6 +1,6 @@
 ## Sitebeskrivning:
 
-En sida där man kan köpa de bästa och finaste apelsinerna för marknadens bästa pris.
+En sida där man kan köpa apelsiner enkelt och smidigt när man än vill. Man skriver endast in sin email och antalet apelsiner man vill ha så blir dom levererade till ens IP adress. 
 
 ## Utvalda enheter och orientering
 
